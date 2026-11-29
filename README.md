@@ -1,26 +1,21 @@
 # Data Analysis Portfolio
 
-This repository contains my practice projects in data analysis and exploratory data analysis (EDA). I use these projects to practise working with datasets, cleaning data, visualising patterns and writing down useful observations.
+This repository collects the analysis projects and practice notebooks I have worked on. The projects use Python and Jupyter to clean data, make charts and look for useful patterns.
 
-## Projects
+## Main analysis projects
 
-| Project | What I worked on |
-|---|---|
-| [Shoe Sales](./Shoe_Sales/) | Exploratory analysis of shoe sales, including sales patterns, brands and customer trends |
-| [Student Performance](./student-performance/) | Exploring student performance data and looking for patterns in the dataset |
-| [Diamond Prices](./Diamond_Prices/) | Working with diamond price data and exploring relationships between its features |
+- [Diamond Prices](./Diamond_Prices/README.md)
+- [Shoe Sales](./Shoe_Sales/README.md)
+- [Student Performance](./student-performance/README.md)
+- [Practice Book](./Practice_Book/README.md)
 
-## Tools
+## More notebooks
 
-- Python
-- Jupyter Notebook
-- Pandas and NumPy
-- Matplotlib and Seaborn
+- `Machine_Learning/` — classification and regression examples
+- `Deep_Learning/` — image classification exercises
+- `NLP/` — a small text modelling example
+- `Web_Scraping/` — collecting and cleaning sample data
 
-## Repository structure
+## Run a project
 
-Each project has its own folder. Where applicable, the folder contains notebooks, data files, images and a project README.
-
-## About
-
-These are hands-on learning projects. I update them as I improve my data analysis, visualisation and communication skills.
+Use Python 3.12 and install the packages from `requirements.txt`. Open a notebook and run its cells from top to bottom. Each project README notes where to set the notebook's working folder. Some notebooks download sample data or use a live website, so those examples need an internet connection.

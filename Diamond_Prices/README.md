@@ -1,32 +1,19 @@
-# Diamond Prices Analysis
+# Diamond Prices
 
-This project explores a diamond prices dataset. The aim is to understand the data, check how its features are related to price and use charts to find patterns.
+I used this notebook to explore a gemstone price dataset and compare price with carat, cut, colour, clarity and dimensions. It includes basic data checks and charts.
 
-## What this project covers
+## Files
 
-- Loading and getting familiar with the dataset
-- Checking data types, missing values and duplicates
-- Exploring the distribution of important columns
-- Comparing diamond features with price
-- Creating visualisations and noting the main observations
+- `Notebook/Diamond_Prices.ipynb` — analysis notebook
+- `Data/cubic_zirconia.csv` — dataset
+- `Images/` — charts used in the analysis
 
-## Tools
+## Charts
 
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+![Cut distribution](./Images/04_cut_wise_distribution.png)
 
-## Project files
+![Price and carat](./Images/08_price_vs_carat.png)
 
-- `Data/` – dataset files
-- `Notebook/` – analysis notebook
-- `Images/` – charts and saved visualisations
+![Feature correlation](./Images/10_feature_correlation.png)
 
-## What I practised
-
-This project gave me practice with data cleaning, exploratory data analysis, visualisation and explaining patterns found in a dataset.
-
-The observations and conclusions are documented in the notebook.
+Open the notebook and run the cells from top to bottom. The notebook reads the dataset from its `datasets` folder in the local completed project.

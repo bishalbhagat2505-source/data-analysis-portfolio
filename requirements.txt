@@ -1,0 +1,21 @@
+# Packages used across the beginner notebooks
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+scipy
+requests
+beautifulsoup4
+openpyxl
+pillow
+opencv-python
+ipykernel
+mlxtend
+plotly
+xgboost
+nltk
+nbformat
+nbclient
+yfinance

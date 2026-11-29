@@ -1,19 +1,19 @@
-#  Student Performance EDA
+# Student Performance
 
-##  Objective
-Analyze how study habits affect exam scores.
+This notebook explores a small dataset of student study habits and exam scores. I used basic checks and charts to look for patterns in the data.
 
-##  Features
-- Hours Studied
-- Sleep Hours
-- Attendance
-- Previous Scores
+## Files
 
-##  Key Insights
-- Study hours strongly impact exam scores
-- Attendance plays a major role
-- Previous scores are strong indicators
+- `notebooks/Student_performance.ipynb` — analysis notebook
+- `data/student_exam_scores.csv` — dataset
+- `images/` — charts from the notebook
 
-##  Future Work
-- Apply regression models
-- Predict student performance
+## Run
+
+Open the notebook and run the cells from top to bottom. Install pandas, NumPy, Matplotlib and Seaborn first.
+
+## Charts
+
+![Study hours and exam score](./images/study_hours_vs_exam_score.png)
+
+![Feature correlations](./images/feature_correlation.png)
