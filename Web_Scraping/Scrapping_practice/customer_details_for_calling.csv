@@ -1,8 +1,0 @@
-CustomerID,First_Name,Last_Name,Phone_Number,Paying Customer,Do_Not_Contact,Street,Country,Pin
-1001,Asha,Sharma,987-654-3210,Y,N,12 MG Road, Bengaluru, India 560001
-1002,Rohan,Mehta,912-345-6789,N,N,45 Park Street, Kolkata, India 700016
-1004,Arjun,Patel,987-650-1234,Y,N,21 Law Garden, Ahmedabad, India 380006
-1005,Neha,Iyer,900-001-2345,N,N,17 Anna Salai, Chennai, India 600002
-1007,Mira,Khan,981-234-5678,Y,N,6 FC Road, Pune, India 411004
-1009,Sara,Singh,981-111-2222,Y,N,10 Connaught Place, New Delhi, India 110001
-1010,Ishaan,Kapoor,989-898-9898,Y,N,55 Residency Road, Bengaluru, India 560025
